@@ -1,8 +1,8 @@
-# ClaudeSpaceFiction
+# lightward-text
 
 A text prototype for **Lightward**: a forever cruise on a relativistic worldship. You are the navigator, woken by the ship's Mind when there is something to decide. Arrive, put crews to work, stay as long as it pays, pick the next star, burn.
 
-**Play it here: https://profundityofscope.github.io/ClaudeSpaceFiction/**
+**Play it here: https://profundityofscope.github.io/lightward-text/**
 
 Type commands or tap the buttons; `help` lists everything. The voyage saves itself in the browser. Add `#seed-12345` to the address to open a particular galaxy.
 
