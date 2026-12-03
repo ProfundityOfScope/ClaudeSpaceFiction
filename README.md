@@ -1,6 +1,6 @@
 # ClaudeSpaceFiction
 
-A text prototype for **Lightspeed**: a forever cruise on a relativistic worldship. You are the navigator, woken by the ship's Mind when there is something to decide. Arrive, put crews to work, stay as long as it pays, pick the next star, burn.
+A text prototype: a forever cruise on a relativistic worldship. You are the navigator, woken by the ship's Mind when there is something to decide. Arrive, put crews to work, stay as long as it pays, pick the next star, burn.
 
 **Play it here: https://profundityofscope.github.io/ClaudeSpaceFiction/**
 
