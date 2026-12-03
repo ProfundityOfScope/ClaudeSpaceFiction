@@ -20,6 +20,7 @@ let historyAt = 0;
 
 // ---- storage: may be missing or blocked, so every access is guarded ----
 
+// The keys keep the game's first working title, so that voyages saved under it are not lost.
 const slot = (seed: number) => `lightspeed.save.${seed}`;
 
 function read(key: string): string | null {
