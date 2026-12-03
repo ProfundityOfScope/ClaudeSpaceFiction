@@ -5,8 +5,9 @@
  * The galaxy is a flat disc. Systems are generated per cell on demand and
  * never enumerated, so `radius` and `totalSystems` can be raised a long way:
  * to a few hundred million systems as things stand. A real galaxy's hundred
- * billion would crowd a flat disc beyond use, and needs the changes listed
- * under "galaxy version 2" in ROADMAP.md.
+ * billion would crowd a flat disc beyond use: that needs the disc to have
+ * thickness, 64-bit ids in place of 32-bit hashes, and names that do not
+ * run out.
  */
 
 /** A brightness tier. Dim stars are common and only seen nearby; bright ones are rare and seen far. */
