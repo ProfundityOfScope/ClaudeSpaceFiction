@@ -1,8 +1,8 @@
 {
-  "name": "lightspeed-mud",
+  "name": "lightward-text",
   "private": true,
   "type": "module",
-  "description": "Text prototype for Lightspeed: a forever cruise on a relativistic worldship.",
+  "description": "Text prototype for Lightward: a forever cruise on a relativistic worldship.",
   "scripts": {
     "build": "node tools/build.mjs",
     "check": "tsc --noEmit",
