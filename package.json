@@ -9,7 +9,6 @@
     "test": "node --test \"test/**/*.test.ts\"",
     "play": "node tools/play.ts",
     "bot": "node tools/bot.ts",
-    "video": "node media/video/render.ts",
     "census": "node tools/census.ts"
   },
   "devDependencies": {
